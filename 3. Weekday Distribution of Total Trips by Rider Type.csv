@@ -1,0 +1,15 @@
+rider_type,day_of_trip,total_trips,percentage
+casual,1,341360,0.1659
+casual,2,242848,0.1180
+casual,3,232402,0.1129
+casual,4,234742,0.1141
+casual,5,267776,0.1301
+casual,6,319060,0.1551
+casual,7,419520,0.2039
+member,1,388421,0.1093
+member,2,514806,0.1449
+member,3,559484,0.1575
+member,4,549602,0.1547
+member,5,570790,0.1606
+member,6,516319,0.1453
+member,7,453633,0.1277
